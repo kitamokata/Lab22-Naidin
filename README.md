@@ -26,3 +26,4 @@ Dictionary и HashSet в C#.
 Ответ: TryGetValue() не бросает исключение если ключа нет, а возвращает false. Одним вызовом получаем и проверку наличия ключа и значение без риска аварийного завершения программы
 
 Результат
+<img width="419" height="421" alt="image" src="https://github.com/user-attachments/assets/a444ec6c-9423-45c0-a66f-0b6408fac450" />
